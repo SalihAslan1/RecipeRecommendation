@@ -1,0 +1,7 @@
+com\recipe\backend\dto\RecipeDto.class
+com\recipe\backend\BackendApplication.class
+com\recipe\backend\config\RestTemplateConfig.class
+com\recipe\backend\dto\RecommendResponse.class
+com\recipe\backend\controller\RecommendationController.class
+com\recipe\backend\dto\RecommendRequest.class
+com\recipe\backend\service\RecommendationService.class
